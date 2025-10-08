@@ -1,0 +1,18 @@
+-- REQUIREMENT -- 
+pip install requests bs4
+
+-- MOT OCCURENCE.JSON --
+exemple: 
+{
+  "formule": ["https://fr.wikipedia.org/wiki/Championnat_du_monde_de_Formule_1_2025", 20],
+  "championnat": 1,
+  "monde": 1,
+  "de": 3,
+  "formule": 2,
+  "1": 2,
+  "2025": 1,
+  "infobox": 1,
+  "compétition": 1,
+  "sportive": 1,
+  "automobile": 1
+}
